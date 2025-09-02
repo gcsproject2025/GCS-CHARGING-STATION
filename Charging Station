@@ -1,0 +1,19 @@
+#pragma once
+
+#include "CoreMinimal.h"
+#include "GameFramework/Actor.h"
+#include "GCSChargingStation.generated.h"
+
+UCLASS()
+class GCS_API AGCSChargingStation : public AActor
+{
+    GENERATED_BODY()
+
+public:
+    AGCSChargingStation();
+
+    UPROPERTY(EditAnywhere, BlueprintReadWrite)
+    FVector Location;
+
+    virtual void BeginPlay() override;
+};
